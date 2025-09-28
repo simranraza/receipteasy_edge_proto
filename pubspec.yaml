@@ -1,0 +1,21 @@
+name: receipteasy_edge_proto
+description: Minimal prototype using edge_detection for auto doc capture
+publish_to: "none"
+version: 0.0.1+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  path_provider: ^2.1.4
+  edge_detection:
+    path: plugins/edge_detection-1.1.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
